@@ -8,6 +8,116 @@ X-WR-CALDESC:공람 중인 개발사업의 의견 제출 마감일
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
+UID:ME20260157-106394@alrimi
+DTSTAMP:20261201T000000Z
+DTSTART;VALUE=DATE:20270106
+DTEND;VALUE=DATE:20270107
+SUMMARY:[의견 마감] 아산남부지구 농촌용수이용체계재편
+ 사업
+DESCRIPTION:사업: 아산남부지구 농촌용수이용체계재편사업
+ \n유형: 전략환경영향평가\n위치: 충청남도 아산시 선장
+ 면 군덕리 (선장로 108-2)\n기관: 기후에너지환경부\n공람
+ 기간: 2026-12-01 ~ 2026-12-30\n의견 제출 마감: 2027-01-06\n\n의
+ 견은 EIASS 에서 본인인증 후 제출합니다.\nhttps://www.eiass.g
+ o.kr/\n\n우리동네 개발사업 알리미
+LOCATION:충청남도 아산시 선장면 군덕리 (선장로 108-2)
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT15H
+DESCRIPTION:아산남부지구 농촌용수이용체계재편사업 의견 
+ 제출 마감 3일 전
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:PT9H
+DESCRIPTION:아산남부지구 농촌용수이용체계재편사업 의견 
+ 제출 오늘 마감
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:ME20260156-106393@alrimi
+DTSTAMP:20261201T000000Z
+DTSTART;VALUE=DATE:20270106
+DTEND;VALUE=DATE:20270107
+SUMMARY:[의견 마감] 청송부남지구 농촌용수이용체계재편
+ 사업
+DESCRIPTION:사업: 청송부남지구 농촌용수이용체계재편사업
+ \n유형: 전략환경영향평가\n위치: 경상북도 청송군 부남
+ 면 양숙리 (양숙새말길 129-7)\n기관: 기후에너지환경부\n
+ 공람기간: 2026-12-01 ~ 2026-12-30\n의견 제출 마감: 2027-01-06\n\
+ n의견은 EIASS 에서 본인인증 후 제출합니다.\nhttps://www.eia
+ ss.go.kr/\n\n우리동네 개발사업 알리미
+LOCATION:경상북도 청송군 부남면 양숙리 (양숙새말길 129-7)
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT15H
+DESCRIPTION:청송부남지구 농촌용수이용체계재편사업 의견 
+ 제출 마감 3일 전
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:PT9H
+DESCRIPTION:청송부남지구 농촌용수이용체계재편사업 의견 
+ 제출 오늘 마감
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:ME20260152-106389@alrimi
+DTSTAMP:20261201T000000Z
+DTSTART;VALUE=DATE:20270106
+DTEND;VALUE=DATE:20270107
+SUMMARY:[의견 마감] 금자지구 다목적농촌용수개발사업
+DESCRIPTION:사업: 금자지구 다목적농촌용수개발사업\n유형:
+  전략환경영향평가\n위치: 전남광주통합특별시 장흥군 
+ 부산면 금자리 (금관길 215)\n기관: 기후에너지환경부\n공
+ 람기간: 2026-12-01 ~ 2026-12-30\n의견 제출 마감: 2027-01-06\n\n
+ 의견은 EIASS 에서 본인인증 후 제출합니다.\nhttps://www.eias
+ s.go.kr/\n\n우리동네 개발사업 알리미
+LOCATION:전남광주통합특별시 장흥군 부산면 금자리 (금관
+ 길 215)
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT15H
+DESCRIPTION:금자지구 다목적농촌용수개발사업 의견 제출 
+ 마감 3일 전
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:PT9H
+DESCRIPTION:금자지구 다목적농촌용수개발사업 의견 제출 
+ 오늘 마감
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:YS20260295-106463@alrimi
+DTSTAMP:20261130T000000Z
+DTSTART;VALUE=DATE:20261214
+DTEND;VALUE=DATE:20261215
+SUMMARY:[의견 마감] 강진 성전 AI 데이터센터 조성을 위한 
+ 군관리계획 결정(변경)
+DESCRIPTION:사업: 강진 성전 AI 데이터센터 조성을 위한 군
+ 관리계획 결정(변경)\n유형: 전략환경영향평가\n위치: 전
+ 남광주통합특별시 강진군 성전면 월하리 (월하안운길 34
+ -2)\n기관: 영산강유역환경청\n공람기간: 2026-11-30 ~ 2026-12-
+ 14\n의견 제출 마감: 2026-12-14\n\n의견은 EIASS 에서 본인인
+ 증 후 제출합니다.\nhttps://www.eiass.go.kr/\n\n우리동네 개발
+ 사업 알리미
+LOCATION:전남광주통합특별시 강진군 성전면 월하리 (월하
+ 안운길 34-2)
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT15H
+DESCRIPTION:강진 성전 AI 데이터센터 조성을 위한 군관리계
+ 획 결정(변경) 의견 제출 마감 3일 전
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:PT9H
+DESCRIPTION:강진 성전 AI 데이터센터 조성을 위한 군관리계
+ 획 결정(변경) 의견 제출 오늘 마감
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
 UID:YS20260293-106444@alrimi
 DTSTAMP:20261130T000000Z
 DTSTART;VALUE=DATE:20261222
@@ -34,6 +144,34 @@ ACTION:DISPLAY
 TRIGGER:PT9H
 DESCRIPTION:장성 송현 골프장(대중형 18홀) 조성사업 군관리
  계획 결정(변경)(안) 의견 제출 오늘 마감
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:JJ20260221-106354@alrimi
+DTSTAMP:20261130T000000Z
+DTSTART;VALUE=DATE:20261229
+DTEND;VALUE=DATE:20261230
+SUMMARY:[의견 마감] 고창 동학농민혁명 성지화사업(무장기
+ 포 역사공원)
+DESCRIPTION:사업: 고창 동학농민혁명 성지화사업(무장기포 
+ 역사공원)\n유형: 전략환경영향평가\n위치: 전북특별자
+ 치도 고창군 공음면 구암리 (구수안길 21-4)\n기관: 전북
+ 지방환경청\n공람기간: 2026-11-30 ~ 2026-12-29\n의견 제출 마
+ 감: 2026-12-29\n\n의견은 EIASS 에서 본인인증 후 제출합니다
+ .\nhttps://www.eiass.go.kr/\n\n우리동네 개발사업 알리미
+LOCATION:전북특별자치도 고창군 공음면 구암리 (구수안길 
+ 21-4)
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT15H
+DESCRIPTION:고창 동학농민혁명 성지화사업(무장기포 역사
+ 공원) 의견 제출 마감 3일 전
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:PT9H
+DESCRIPTION:고창 동학농민혁명 성지화사업(무장기포 역사
+ 공원) 의견 제출 오늘 마감
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
@@ -113,6 +251,33 @@ ACTION:DISPLAY
 TRIGGER:PT9H
 DESCRIPTION:진관천 소하천정비종합계획(변경) 의견 제출 오
  늘 마감
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:JJ20260234-106465@alrimi
+DTSTAMP:20261124T000000Z
+DTSTART;VALUE=DATE:20261230
+DTEND;VALUE=DATE:20261231
+SUMMARY:[의견 마감] 정읍시 농어촌도로 기본 및 정비계획
+DESCRIPTION:사업: 정읍시 농어촌도로 기본 및 정비계획\n유
+ 형: 전략환경영향평가\n위치: 1 시점 : 전북특별자치도 
+ 정읍시 신태인읍 백산리 (마동길 28-7)\n기관: 전북지방환
+ 경청\n공람기간: 2026-11-24 ~ 2026-12-23\n의견 제출 마감: 2026-
+ 12-30\n\n의견은 EIASS 에서 본인인증 후 제출합니다.\nhttps:/
+ /www.eiass.go.kr/\n\n우리동네 개발사업 알리미
+LOCATION:1 시점 : 전북특별자치도 정읍시 신태인읍 백산리 
+ (마동길 28-7)
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2DT15H
+DESCRIPTION:정읍시 농어촌도로 기본 및 정비계획 의견 제출
+  마감 3일 전
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:PT9H
+DESCRIPTION:정읍시 농어촌도로 기본 및 정비계획 의견 제출
+  오늘 마감
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
